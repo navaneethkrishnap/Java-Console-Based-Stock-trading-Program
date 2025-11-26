@@ -18,7 +18,7 @@ It demonstrates the use of:
 
 ---
 
-## Tree hierarchy
+## Tree Structure
 ```
 StockTradingApp/
 │
