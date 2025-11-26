@@ -124,11 +124,11 @@ These classes map directly to database tables and hold application data.
 DAO classes communicate with the database and perform CRUD operations.
 
 - `UsersDAO.java` — Handles user-related DB operations (register, login, update).
-- `OrdersDAO.java` — Creates and retrieves user orders.
-- `OrderStocksDAO.java` — Saves and fetches individual order stock items.
+- `OrdersDAO.java` — Creates and retrieves user orders and also stores failed orders.
+- `OrderStocksDAO.java` — Saves and fetches individual order stock items (only successful orders are saved).
 - `StocksDAO.java` — Retrieves stock list, prices, and stock metadata.
-- `PortfolioDAO.java` — Manages user's portfolio id.
-- `TransactionLogDAO.java` — Stores transaction history entries.
+- `PortfolioDAO.java` — Manages user's unique portfolio id that is required for `PortfolioHoldingsDAO.java`.
+- `TransactionLogDAO.java` — Stores successful transaction history entries.
 - `PortfolioHoldingsDAO.java` — Manages stock holdings inside a user's portfolio.
 
 ---
